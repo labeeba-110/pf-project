@@ -1,155 +1,133 @@
-Student Result Management System (C++)
-📌 Project Overview
+# 🎓 Student Result Management System (C++)
 
-This project is a console-based Student Result Management System developed in C++.
-It allows the user to manage student academic records, calculate results, assign grades, and generate class reports.
-The system also supports file handling to save and load data permanently.
+A console-based Student Result Management System developed in **C++** as a **Programming Fundamentals (Semester 1)** academic project.
 
-🎯 Features
+## 📖 Project Overview
 
-Add new student records
+This application allows users to manage student academic records efficiently. It supports adding, updating, searching, and deleting student information while automatically calculating grades and generating class reports. Student data is stored using file handling to ensure persistence between program runs.
 
-Display all students in sorted order
+---
 
-Search student by roll number
+## ✨ Features
 
-Update student details
+- ➕ Add new student records
+- 📋 Display all students
+- 🔍 Search students by roll number
+- ✏️ Update student information
+- ❌ Delete student records
+- 📊 Automatically calculate percentage and grades
+- 📈 Generate class reports
+- 📚 Subject-wise statistics
+- 💾 Save records to a file
+- 📂 Load records automatically when the program starts
 
-Delete student records
+---
 
-Calculate percentage and grade automatically
+## 🛠 Technologies Used
 
-Generate class report (average, highest, lowest)
+- C++
+- File Handling (`ifstream`, `ofstream`)
+- Arrays
+- Structures (`struct`)
+- Functions
+- Loops
+- Conditional Statements
+- Bubble Sort
+- Input Validation
 
-Subject-wise statistics
+---
 
-Save data to file
+## 📂 Data Storage
 
-Load data from file at program start
+The application stores data in:
 
-🧱 Concepts Used
+```
+students.txt
+```
 
-This project is built using core C++ concepts:
+Student records are automatically loaded when the program starts and saved when the program exits.
 
-Structures (struct)
+---
 
-Arrays
+## 📊 Grading Criteria
 
-Functions
+| Component | Weight |
+|-----------|-------:|
+| Quizzes | 10% |
+| Assignments | 10% |
+| Midterm | 30% |
+| Final Exam | 50% |
 
-Conditional statements
+### Grade Scale
 
-Loops
+| Percentage | Grade |
+|------------|------|
+| 85% and above | A |
+| 75–84% | B |
+| 65–74% | C |
+| 50–64% | D |
+| Below 50% | F |
 
-File handling (ifstream, ofstream)
+---
 
-Sorting (Bubble Sort)
+## 🆔 Roll Number Format
 
-Input validation
-
-C-style strings
-
-📂 File Handling
-
-File Name: students.txt
-
-Student data is saved when the program exits.
-
-Student data is loaded automatically when the program starts.
-
-This ensures data persistence.
-
-🧮 Result Calculation Criteria
-Component	Weightage
-Quizzes	10%
-Assignments	10%
-Midterm	30%
-Final Exam	50%
-🏷️ Grade System
-Percentage	Grade
-≥ 85	A
-≥ 75	B
-≥ 65	C
-≥ 50	D
-< 50	F
-🔍 Roll Number Format
-
-The roll number must follow this format:
-
+```
 25X-1234
+```
 
+- First two characters → digits
+- Third character → uppercase letter
+- Fourth character → hyphen (-)
+- Last four characters → digits
 
-First 2 characters → digits
+---
 
-3rd character → uppercase alphabet
+## ▶️ How to Run
 
-4th character → hyphen (-)
+Compile:
 
-Last 4 characters → digits
-
-▶️ How to Run the Project
-
-Compile the program using a C++ compiler:
-
+```bash
 g++ main.cpp -o studentSystem
+```
 
+Run:
 
-Run the executable:
-
+```bash
 ./studentSystem
+```
 
+Follow the on-screen menu.
 
-Follow the on-screen menu options.
+---
 
-📊 Menus Available
-Main Menu
+## ⚠️ Limitations
 
-Student Operations
+- Maximum of 100 students
+- Console-based application
+- Uses arrays instead of dynamic containers
 
-File Operations
+---
 
-Class Report
+## 🚀 Future Improvements
 
-Exit
+- Replace arrays with `vector`
+- Replace C-style strings with `std::string`
+- Add a graphical user interface (GUI)
+- Improve data storage format (CSV or database)
 
-Student Operations
+---
 
-Add Student
+## 👩‍💻 Author
 
-Display All Students
+**Labeeba Zainab**
 
-Search Student
+**Course:** Programming Fundamentals
 
-Update Student
+**Language:** C++
 
-Delete Student
+---
 
-⚠️ Limitations
+## 📚 Academic Note
 
-Maximum 100 students
-
-Uses arrays instead of dynamic containers
-
-Console-based (no GUI)
-
-🛠️ Future Improvements
-
-Use vector instead of arrays
-
-Use string instead of C-style strings
-
-Add GUI support
-
-Improve file format (CSV or binary)
-
-👨‍🎓 Author
-
-Project Type: Academic / Viva Project
-
-Language: C++
-
-Paradigm: Procedural Programming
-
-✅ Conclusion
-
-This project demonstrates effective use of basic C++ programming concepts, file handling, and data management techniques to build a functional student result management system.
+This project was developed as a Semester 1 Programming Fundamentals project to strengthen understanding of C++ programming, file handling, data management, and problem-solving techniques.
